@@ -1,22 +1,24 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Tambah Produk</title>
 </head>
+
 <body>
     <h1>Tambah Produk</h1>
 
     <p><a href="{{ route('product.index') }}">Kembali ke Daftar Produk</a></p>
 
     @if($errors->any())
-        <div>
-            <p>Terjadi kesalahan:</p>
-            <ul>
-                @foreach($errors->all() as $error)
-                    <li>{{ $error }}</li>
-                @endforeach
-            </ul>
-        </div>
+    <div>
+        <p>Terjadi kesalahan:</p>
+        <ul>
+            @foreach($errors->all() as $error)
+            <li>{{ $error }}</li>
+            @endforeach
+        </ul>
+    </div>
     @endif
 
     <form action="{{ route('product.store') }}" method="POST">
@@ -40,4 +42,5 @@
         <button type="submit">Simpan</button>
     </form>
 </body>
+
 </html>

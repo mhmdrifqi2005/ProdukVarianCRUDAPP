@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Detail Varian Produk</title>
 </head>
+
 <body>
     <h1>Detail Varian Produk</h1>
 
@@ -17,4 +19,5 @@
         <p><strong>Diperbarui:</strong> {{ $variant->updated_at }}</p>
     </div>
 </body>
+
 </html>
